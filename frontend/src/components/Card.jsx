@@ -1,0 +1,2 @@
+import React from 'react';
+export default function Card({title,right,children,className=''}){return (<div className={`bg-white rounded-2xl shadow-sm border border-slate-100 ${className}`}>{(title||right)&&(<div className='px-4 py-3 border-b border-slate-100 flex items-center justify-between'><div className='font-semibold text-slate-800'>{title}</div><div>{right}</div></div>)}<div className='p-4'>{children}</div></div>);}

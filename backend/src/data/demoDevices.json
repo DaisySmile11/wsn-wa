@@ -1,0 +1,50 @@
+[
+  {
+    "id": "demo_1",
+    "name": "demo_1",
+    "label": "Cửa Đại (Quảng Nam)",
+    "lat": 15.885,
+    "lng": 108.336,
+    "locationText": "Quảng Nam"
+  },
+  {
+    "id": "demo_2",
+    "name": "demo_2",
+    "label": "Cần Giờ (TP.HCM)",
+    "lat": 10.451,
+    "lng": 106.91,
+    "locationText": "TP.HCM"
+  },
+  {
+    "id": "demo_3",
+    "name": "demo_3",
+    "label": "Cửa Lò (Nghệ An)",
+    "lat": 18.806,
+    "lng": 105.723,
+    "locationText": "Nghệ An"
+  },
+  {
+    "id": "sensor_1",
+    "name": "sensor_1",
+    "label": "Phú Quốc (Kiên Giang)",
+    "lat": 10.227,
+    "lng": 103.964,
+    "locationText": "Kiên Giang"
+  },
+  {
+    "id": "sensor_2",
+    "name": "sensor_2",
+    "label": "Nha Trang (Khánh Hòa)",
+    "lat": 12.238,
+    "lng": 109.196,
+    "locationText": "Khánh Hòa"
+  },
+  {
+    "id": "sensor_3",
+    "name": "sensor_3",
+    "label": "Hạ Long (Quảng Ninh)",
+    "lat": 20.951,
+    "lng": 107.084,
+    "locationText": "Quảng Ninh"
+  }
+]
